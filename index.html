@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muestra de rediseño de BlackBike (no es la tienda)</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Sillines, manillares integrados y una horquilla rígida de fibra de carbono para carretera y MTB. Tienda de Barcelona desde 2013, con garantía total y 30 días para devolver.">
+<meta name="theme-color" content="#ffffff">
+<!-- the card a shared link shows in WhatsApp, Instagram, Telegram… -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BlackBike">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Muestra de rediseño de BlackBike">
+<meta property="og:description" content="Propuesta de diseño, solo para verla. La tienda real es blackbike.es.">
+<meta property="og:image" content="https://www.blackbike.es/cdn/shop/products/P1010849.jpg?width=1200&amp;height=630&amp;crop=center">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sillín de carbono Blackbike 2 en negro brillo con el logo BIKE">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="https://www.blackbike.es/cdn/shop/files/favicon_49d34ff4-3901-49b5-a9f3-622b4fb5b29c.png?v=1623791086">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://www.blackbike.es">
+<!-- only the widths and weights the page uses: upright 500–740, italic 800–900, 100–140% wide -->
+<link href="https://fonts.googleapis.com/css2?family=Anybody:ital,wdth,wght@0,100..140,500..740;1,100..140,800..900&family=Schibsted+Grotesk:wght@400..600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/blackbike-2-negro-1200.webp" imagesrcset="assets/blackbike-2-negro-800.webp 800w, assets/blackbike-2-negro-1200.webp 1200w, assets/blackbike-2-negro-1800.webp 1800w" imagesizes="(min-width: 961px) 780px, calc(100vw - 40px)" fetchpriority="high">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Ir al contenido</a>
+<p class="demo">Muestra de diseño, no es la tienda: aquí no se compra. La tienda real es <a href="https://www.blackbike.es" rel="noopener">blackbike.es</a></p>
+
+<header class="hd" id="top">
+  <div class="wrap hd-in">
+    <a class="logo" href="#top" aria-label="BlackBike, inicio"><img class="logo-mark" src="https://www.blackbike.es/cdn/shop/files/favicon_49d34ff4-3901-49b5-a9f3-622b4fb5b29c.png?v=1623791086" width="149" height="148" alt=""><span>BlackBike</span></a>
+    <nav class="nav" id="nav" aria-label="Secciones">
+      <a href="#sillines">Sillines</a>
+      <a href="#manillares">Manillares</a>
+      <a href="#horquilla">Horquilla</a>
+      <a href="#complementos">Complementos</a>
+      <a href="#tienda">La tienda</a>
+    </nav>
+    <div class="tools">
+      <button class="tool" id="searchBtn" type="button" aria-expanded="false" aria-controls="searchPanel">Buscar</button>
+      <button class="tool" id="cartBtn" type="button" aria-expanded="false" aria-controls="drawer">Carrito <span id="cartCount">0</span></button>
+      <button class="tool menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav">Menú</button>
+    </div>
+  </div>
+  <div class="search" id="searchPanel" hidden>
+    <form class="wrap search-in" action="https://www.blackbike.es/search" method="get" role="search">
+      <label for="q">Buscar en la tienda</label>
+      <input id="q" name="q" type="search" placeholder="Sillín, manillar, horquilla…" autocomplete="off">
+      <input type="hidden" name="type" value="product">
+      <button class="btn" type="submit">Buscar</button>
+    </form>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="wrap hero-in">
+    <div class="hero-top">
+      <h1 id="heroTitle" class="hero-title"><span class="hero-kind">Sillín de carbono</span> <span class="hero-model">Blackbike 2</span></h1>
+      <div class="swatches" role="group" aria-label="Color del sillín">
+        <span class="sw-name" id="heroColor" aria-hidden="true">Negro</span>
+        <button type="button" class="sw sw-negro" data-hero="Negro" aria-pressed="true"><span class="sr">Negro</span></button>
+        <button type="button" class="sw sw-blanco" data-hero="Blanco" aria-pressed="false"><span class="sr">Blanco</span></button>
+      </div>
+    </div>
+
+    <div class="hero-stage">
+      <p class="readout" aria-hidden="true"><span class="num" id="grams">120</span><span class="unit">g</span></p>
+      <a class="saddle" id="saddle" href="https://www.blackbike.es/products/sillin-de-carbono-blackbike-2" rel="noopener" aria-label="Ver el sillín Blackbike 2 en negro en blackbike.es">
+        <span class="saddle-body">
+          <img class="on" data-hero-img="Negro" src="assets/blackbike-2-negro-1200.webp" srcset="assets/blackbike-2-negro-800.webp 800w, assets/blackbike-2-negro-1200.webp 1200w, assets/blackbike-2-negro-1800.webp 1800w" sizes="(min-width: 961px) 780px, calc(100vw - 40px)" width="1800" height="1350" fetchpriority="high" alt="Sillín de carbono Blackbike 2 en negro">
+          <!-- the white one loads after the page, or as soon as a pointer nears the colour swatches -->
+          <img data-hero-img="Blanco" data-srcset="assets/blackbike-2-blanco-800.webp 800w, assets/blackbike-2-blanco-1200.webp 1200w, assets/blackbike-2-blanco-1800.webp 1800w" sizes="(min-width: 961px) 780px, calc(100vw - 40px)" width="1800" height="1350" alt="Sillín de carbono Blackbike 2 en blanco" aria-hidden="true" decoding="async">
+        </span>
+      </a>
+    </div>
+
+    <div class="hero-foot">
+      <div class="hero-spec">
+        <p>Carcasa de carbono T800 con el canal central abierto. Pesa 120 gramos y aguanta hasta 150 kg.</p>
+        <a class="link" href="#sillines">Ver todas las piezas</a>
+      </div>
+      <div class="hero-buy">
+        <p class="price"><span class="now">69,95 €</span></p>
+        <button class="btn btn-add btn-lg" type="button" data-add="blackbike-2" aria-label="Añadir al carrito: Blackbike 2"><span class="btn-l">Añadir al carrito</span><span class="puck" aria-hidden="true"><svg viewBox="0 0 16 16"><path class="i-plus" d="M8 2.5v11M2.5 8h11"/><path class="i-check" d="M2.8 8.6l3.4 3.3 7-7.6"/></svg></span></button>
+      </div>
+    </div>
+  </div>
+  <ul class="wrap assure" aria-label="Condiciones de compra">
+    <li><b>Envío gratis</b> por tiempo limitado</li>
+    <li><b>Garantía total</b> con sustitución de la pieza</li>
+    <li><b>30 días</b> para devolverla</li>
+    <li><b>Fotos reales</b>, sin retocar</li>
+  </ul>
+</section>
+
+<section class="saddles" id="sillines" aria-labelledby="sTitle">
+  <div class="wrap sec-head">
+    <h2 id="sTitle">Sillines</h2>
+    <p>Dos sillines de carbono con el canal central abierto. El Superlight X, todo carbono y sin acolchado, para la posición de carrera. El Blackbike 2, aún más ligero y con el logo bien a la vista.</p>
+  </div>
+  <div class="diptych" id="saddlePieces"></div>
+  <div class="wrap versus" id="versus"></div>
+</section>
+
+<section class="bars dark" id="manillares" aria-labelledby="bTitle">
+  <div class="wrap sec-head">
+    <h2 id="bTitle">Manillares</h2>
+    <p>Integrados con la potencia y el cableado por dentro, o clásicos para tu potencia de siempre. Elige un modelo para verlo de cerca.</p>
+  </div>
+  <div class="wrap">
+    <div class="lineup" role="tablist" aria-label="Modelos de manillar" id="lineup"></div>
+    <div class="stage" id="barStage" role="tabpanel" tabindex="-1"></div>
+    <section class="cmp" id="cmp" aria-labelledby="cmpTitle"></section>
+    <section class="fit" id="fit" aria-labelledby="fitTitle">
+      <div class="fit-intro">
+        <h3 id="fitTitle">¿Qué medida te va?</h3>
+        <p>En carretera, el ancho del manillar suele ser el de tus hombros, y la potencia, la misma que llevas ahora. Los de MTB se recortan a tu medida.</p>
+      </div>
+      <div class="fit-form" id="fitForm"></div>
+      <div class="fit-result" id="fitResult" aria-live="polite"></div>
+    </section>
+    <p class="lineup-note" id="barNote"></p>
+  </div>
+</section>
+
+<section class="fork" id="horquilla" aria-labelledby="fTitle">
+  <div class="wrap fork-in" id="forkPiece"></div>
+</section>
+
+<section class="extras" id="complementos" aria-labelledby="xTitle">
+  <div class="wrap sec-head">
+    <h2 id="xTitle">Complementos</h2>
+    <p>Lo pequeño que remata el montaje.</p>
+  </div>
+  <div class="wrap tray" id="tray"></div>
+  <div class="wrap gone">
+    <h3>Sin stock ahora mismo</h3>
+    <ul id="gone"></ul>
+  </div>
+</section>
+
+<section class="house" id="tienda" aria-labelledby="hTitle">
+  <div class="wrap house-in">
+    <figure class="house-photo">
+      <img src="https://www.blackbike.es/cdn/shop/files/DSC01117entamanogrande.png?width=1100" width="1280" height="853" loading="lazy" alt="Manillar integrado BlackBike montado en una MTB con el logo naranja en el cuadro">
+    </figure>
+    <div class="house-text">
+      <h2 id="hTitle">Una tienda pequeña de Barcelona</h2>
+      <p>BlackBike nació en Barcelona en 2013. La empezaron dos amigos aficionados al ciclismo con una idea sencilla: piezas de fibra de carbono de calidad, con garantía y a un precio asequible.</p>
+      <p>Por eso el catálogo es corto. Cada pieza está fotografiada tal cual, sin retoques: lo que ves es lo que te llega.</p>
+      <dl class="terms">
+        <div><dt>Garantía total</dt><dd>Si una pieza falla, te la sustituimos. Vale para todos los productos.</dd></div>
+        <div><dt>30 días</dt><dd>Para devolver tu pedido si no te convence. <a href="https://www.blackbike.es/pages/garantia-de-reembolso-y-devoluciones" rel="noopener">Condiciones de devolución</a></dd></div>
+        <div><dt>Envío</dt><dd>Lo marcado con envío 24/48 horas sale urgente. El resto llega en 5 a 15 días laborables.</dd></div>
+        <div><dt>Pago</dt><dd>Tarjeta de crédito o débito, Apple Pay, Google Pay o PayPal.</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="voices dark" aria-labelledby="vTitle">
+  <div class="wrap voices-in">
+    <h2 id="vTitle">Lo que dicen quienes ya ruedan con ellas</h2>
+    <blockquote class="v-main"><p>“Parece mentira, pero es más cómodo de lo que parece. En salidas de casi dos horas va bien.”</p><footer>Cristian J.</footer></blockquote>
+    <blockquote><p>“Sillín increíble, súper cómodo y queda muy bien en la bici. Sin duda llama la atención.”</p><footer>David J.</footer></blockquote>
+    <blockquote><p>“Ligero y cómodo. Queda espectacular.”</p><footer>Pedro S.</footer></blockquote>
+    <blockquote><p>“Producto de acabado excelente.”</p><footer>Lucía A.</footer></blockquote>
+  </div>
+</section>
+
+<section class="faq" aria-labelledby="qTitle">
+  <div class="wrap faq-in">
+    <h2 id="qTitle">Preguntas frecuentes</h2>
+    <div class="faq-list">
+      <details><summary>¿Los sillines valen para carretera y para MTB?</summary><p>Sí. Son compatibles con el 99% de las tijas y bicicletas, de carretera y de montaña.</p></details>
+      <details><summary>¿Qué medida de manillar elijo?</summary><p>Lo normal es un ancho parecido al de tus hombros y la misma longitud de potencia que llevas ahora. Si dudas, escríbenos a <a href="mailto:blackbike.es@gmail.com">blackbike.es@gmail.com</a> con las medidas de tu bici y te ayudamos.</p></details>
+      <details><summary>¿Cuánto tarda en llegar?</summary><p>Los productos marcados con envío 24/48 horas salen urgentes. El resto tarda de 5 a 15 días laborables.</p></details>
+      <details><summary>¿Y si una pieza sale mal?</summary><p>Todos los productos tienen garantía total: te sustituimos la pieza. Y tienes 30 días para devolver el pedido si no te convence.</p></details>
+      <details><summary>¿Las fotos son del producto real?</summary><p>Sí. Son fotos del producto tal cual, sin retocar.</p></details>
+      <details><summary>¿Cómo puedo pagar?</summary><p>Con tarjeta de crédito o débito, Apple Pay, Google Pay o PayPal. El pago se hace en la tienda de blackbike.es.</p></details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="ft dark">
+  <div class="wrap">
+    <div class="ft-top">
+      <form class="news" onsubmit="return false">
+        <h2>Novedades y ofertas por correo</h2>
+        <p>Te escribimos cuando llega una pieza nueva o hay una oferta. Puedes darte de baja cuando quieras.</p>
+        <div class="news-field">
+          <label class="sr" for="nlEmail">Tu correo electrónico</label>
+          <input id="nlEmail" type="email" disabled placeholder="tu@correo.com" autocomplete="email">
+          <button class="btn" type="button" disabled>Suscribirme</button>
+        </div>
+      </form>
+      <div class="ft-contact">
+        <h2>Escríbenos</h2>
+        <p><a href="mailto:blackbike.es@gmail.com">blackbike.es@gmail.com</a></p>
+        <p><a href="https://www.instagram.com/blackbike.es/" rel="noopener">Instagram @blackbike.es</a></p>
+      </div>
+    </div>
+    <div class="ft-cols">
+      <nav aria-label="Tienda"><h3>Tienda</h3>
+        <a href="#sillines">Sillines</a><a href="#manillares">Manillares</a><a href="#horquilla">Horquilla T35</a><a href="#complementos">Complementos</a>
+      </nav>
+      <nav aria-label="Ayuda"><h3>Ayuda</h3>
+        <a href="https://www.blackbike.es/pages/preguntas-frecuentes-faq" rel="noopener">Preguntas frecuentes</a>
+        <a href="https://www.blackbike.es/pages/contacto" rel="noopener">Contacto</a>
+        <a href="https://www.blackbike.es/pages/garantia-de-reembolso-y-devoluciones" rel="noopener">Garantía y devoluciones</a>
+        <a href="https://www.blackbike.es/account" rel="noopener">Mi cuenta</a>
+      </nav>
+      <nav aria-label="Legal"><h3>Legal</h3>
+        <a href="https://www.blackbike.es/pages/terminos-y-condiciones" rel="noopener">Términos y condiciones</a>
+        <a href="https://www.blackbike.es/policies/refund-policy" rel="noopener">Política de reembolso</a>
+        <a href="https://www.facebook.com/Blackbikees-1101520613348473/" rel="noopener">Facebook</a>
+      </nav>
+    </div>
+    <div class="ft-sign">
+      <p class="sign">Disfruta sin límites</p>
+      <p class="legal">© 2026 BlackBike.es, Barcelona</p>
+    </div>
+  </div>
+</footer>
+
+<div class="scrim" id="scrim" hidden></div>
+<div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" hidden>
+  <div class="drawer-head"><h2 id="drawerTitle">Tu carrito</h2><button class="tool" id="closeCart" type="button">Cerrar</button></div>
+  <div class="drawer-body" id="drawerBody"></div>
+  <div class="drawer-foot" id="drawerFoot"></div>
+</div>
+<dialog class="viewer dark" id="viewer" aria-labelledby="viewerName">
+  <div class="v-bar">
+    <p class="v-name" id="viewerName"></p>
+    <p class="v-hint">Pulsa la foto para ampliarla</p>
+    <button class="v-close" id="viewerClose" type="button">Cerrar</button>
+  </div>
+  <div class="v-body" id="viewerBody"></div>
+</dialog>
+<div class="buybar" id="buybar" role="region" aria-label="Compra rápida" inert></div>
+<p class="sr" id="live" role="status" aria-live="polite"></p>
+
+<script>window.BB_DEMO = true;</script>
+<script src="products.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
